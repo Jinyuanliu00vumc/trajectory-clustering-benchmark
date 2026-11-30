@@ -1,0 +1,2 @@
+"episodes","observed_visits","visit_min","visit_max","lower_n","higher_n","sbp_fpcs","dbp_fpcs","pca5_pve","bmi_ga_lower","bmi_ga_higher","min_week","max_week","mean_sbp_lower","mean_sbp_higher","mean_dbp_lower","mean_dbp_higher"
+3934,38172,3.29999995231628,39.9000015258789,2563,1371,8,7,0.986611688999931,9.60000038146973,9.69999980926514,5,39,112.106949386473,123.032163414631,70.687790437404,71.7784743342521

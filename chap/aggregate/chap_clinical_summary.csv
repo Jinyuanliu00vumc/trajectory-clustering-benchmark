@@ -1,0 +1,8 @@
+"variable","characteristic","lower","higher","lower_observed","higher_observed","difference","unit"
+"age","Maternal age, years","30.6 (5.4)","30.3 (5.7)",2563,1371,-0.322221000774633,"years"
+"bmi","First recorded BMI, kg/m^2","25.1 (5.8)","28.9 (7.7)",2563,1370,3.83235490546775,"kg/m^2"
+"chtndx_any","Recorded chronic hypertension diagnosis","59/2563 (2.3%)","129/1371 (9.4%)",2563,1371,7.10720051635332,"percentage points"
+"diabetes","Type 2 diabetes","97/2563 (3.8%)","75/1371 (5.5%)",2563,1371,1.68583212882196,"percentage points"
+"ckd","Chronic kidney disease","63/2563 (2.5%)","56/1371 (4.1%)",2563,1371,1.62655280939294,"percentage points"
+"nullip","Nulliparous","1070/2563 (41.7%)","622/1371 (45.4%)",2563,1371,3.62039265505611,"percentage points"
+"tobacco","Recorded tobacco use","94/2563 (3.7%)","57/1371 (4.2%)",2563,1371,0.489972176000669,"percentage points"
